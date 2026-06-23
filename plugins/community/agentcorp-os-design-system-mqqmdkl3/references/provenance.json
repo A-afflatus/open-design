@@ -1,0 +1,40 @@
+{
+  "candidateId": "6941b3e2-adc4-4a4e-9774-50e00835a271",
+  "projectId": "ds-agentcorp-os-ai-design-system",
+  "runId": "340c4ed1-7076-458e-82cb-5472c2fb086d",
+  "conversationId": "bb6a0ea3-ea69-459a-88f0-e20a446ef728",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782217545147
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6238,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 5382,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2997,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 10056,
+      "copied": true
+    }
+  ]
+}

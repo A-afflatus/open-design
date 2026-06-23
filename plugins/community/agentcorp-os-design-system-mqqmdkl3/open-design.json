@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "agentcorp-os-design-system-mqqmdkl3",
+  "title": "AgentCorp OS Design System",
+  "version": "0.1.0",
+  "description": "> 企业级 AI Ops 控制台设计系统 · 深色高端 SaaS · 老板工作台 > Surface: web (desktop-first dark console)",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
